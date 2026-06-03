@@ -1,0 +1,56 @@
+[
+  {
+    "tier": 1,
+    "name": "Code/DX Snapshot",
+    "price": 5,
+    "currency": "USDC",
+    "description": "A high-speed, automated 'health check' of your public repository or documentation. Perfect for finding low-hanging fruit in under 2 hours.",
+    "deliverables": [
+      "1-page Markdown health summary",
+      "Broken link check",
+      "Basic README/License verification",
+      "Top 3 'Quick Win' recommendations"
+    ],
+    "out_of_scope": [
+      "Deep logic review",
+      "Manual security testing",
+      "Private repositories"
+    ]
+  },
+  {
+    "tier": 2,
+    "name": "Code/DX Audit Express",
+    "price": 20,
+    "currency": "USDC",
+    "description": "Our signature human-assisted review. We dive into your code and docs to find 5-10 actionable DX and quality improvements within 24 hours.",
+    "deliverables": [
+      "Standardized Audit Report",
+      "5-10 detailed findings with evidence",
+      "Remediation guidance for each finding",
+      "Positive highlights of your current setup"
+    ],
+    "out_of_scope": [
+      "Full architectural redesign",
+      "Extensive penetration testing",
+      "Ongoing support"
+    ]
+  },
+  {
+    "tier": 3,
+    "name": "Code/DX Deep Review",
+    "price": 100,
+    "currency": "USDC",
+    "description": "A comprehensive, deep-dive assessment of your project's architecture, developer onboarding, and security posture. Human-led and AI-enhanced.",
+    "deliverables": [
+      "Comprehensive Multi-page Report",
+      "15+ detailed findings",
+      "Architectural & Scalability analysis",
+      "Developer onboarding friction map",
+      "Security best-practice audit"
+    ],
+    "out_of_scope": [
+      "Fixing the code for you (Implementation)",
+      "Official certification/compliance"
+    ]
+  }
+]

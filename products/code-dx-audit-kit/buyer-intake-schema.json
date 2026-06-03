@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Code/DX Audit Buyer Intake",
+  "type": "object",
+  "properties": {
+    "target_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "The public URL of the GitHub repo, API docs, or project to be audited."
+    },
+    "tier_selected": {
+      "type": "string",
+      "enum": ["Snapshot", "Express", "Deep"],
+      "description": "The service tier purchased."
+    },
+    "focus_areas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["Documentation", "Onboarding", "Code Quality", "API Design", "Security Basics"]
+      },
+      "description": "Specific areas you want the auditor to focus on."
+    },
+    "specific_concerns": {
+      "type": "string",
+      "maxLength": 500,
+      "description": "Any specific questions or issues you are currently facing (optional)."
+    },
+    "access_granted": {
+      "type": "boolean",
+      "default": false,
+      "description": "Have you granted temporary access to a private repo? (Only if pre-arranged via platform)."
+    }
+  },
+  "required": ["target_url", "tier_selected"],
+  "additionalProperties": false
+}
