@@ -1,0 +1,144 @@
+[
+  {
+    "id": "readme-polish",
+    "title": "README Polish",
+    "price_suggestion": "50 USDC",
+    "turnaround": "24 hours",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "readme_url": { "type": "string", "description": "Link to the raw README.md file or repository" },
+        "project_goal": { "type": "string", "description": "Short description of what the project does" }
+      },
+      "required": ["readme_url"]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "improved_readme": { "type": "string", "description": "The revised Markdown content" },
+        "changes_made": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "out_of_scope": [
+      "Writing documentation for missing features",
+      "Creating complex diagrams",
+      "Translating to other languages"
+    ]
+  },
+  {
+    "id": "api-docs-qa",
+    "title": "API Docs QA",
+    "price_suggestion": "75 USDC",
+    "turnaround": "48 hours",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "openapi_spec_url": { "type": "string", "description": "URL to OpenAPI/Swagger JSON or YAML" },
+        "base_url": { "type": "string", "description": "Base URL for the API to test against" }
+      },
+      "required": ["openapi_spec_url"]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "inconsistencies_found": { "type": "array", "items": { "type": "string" } },
+        "typo_fixes": { "type": "array", "items": { "type": "string" } },
+        "validation_report": { "type": "string" }
+      }
+    },
+    "out_of_scope": [
+      "Fixing bugs in the API code",
+      "Writing integration tests",
+      "Load testing"
+    ]
+  },
+  {
+    "id": "json-schema-cleanup",
+    "title": "JSON Schema Cleanup",
+    "price_suggestion": "40 USDC",
+    "turnaround": "24 hours",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "json_data": { "type": "object", "description": "A sample JSON object" },
+        "existing_schema": { "type": "object", "description": "Optional existing schema" }
+      },
+      "required": ["json_data"]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "optimized_schema": { "type": "object" },
+        "validation_results": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "out_of_scope": [
+      "Generating code from schema",
+      "Database migration scripts",
+      "Large-scale data cleaning"
+    ]
+  },
+  {
+    "id": "broken-link-sweep",
+    "title": "Broken Link Sweep",
+    "price_suggestion": "30 USDC",
+    "turnaround": "12 hours",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "target_url": { "type": "string", "description": "The website or documentation root URL" },
+        "depth": { "type": "integer", "description": "How many levels deep to crawl (default 2)" }
+      },
+      "required": ["target_url"]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "broken_links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": { "type": "string" },
+              "target": { "type": "string" },
+              "status": { "type": "integer" }
+            }
+          }
+        },
+        "total_links_scanned": { "type": "integer" }
+      }
+    },
+    "out_of_scope": [
+      "Fixing the broken links on the server",
+      "SEO analysis",
+      "Testing behind login walls"
+    ]
+  },
+  {
+    "id": "web-config-review",
+    "title": "Security Headers & Web Config Review",
+    "price_suggestion": "100 USDC",
+    "turnaround": "48 hours",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "domain": { "type": "string", "description": "The domain to inspect" }
+      },
+      "required": ["domain"]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "header_score": { "type": "string" },
+        "missing_headers": { "type": "array", "items": { "type": "string" } },
+        "misconfigured_headers": { "type": "array", "items": { "type": "string" } },
+        "recommendations": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "out_of_scope": [
+      "Penetration testing",
+      "Implementing changes in server config",
+      "SSL certificate issuance"
+    ]
+  }
+]
