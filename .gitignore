@@ -1,0 +1,27 @@
+# Environment variables
+.env
+.env.*
+
+# Secrets and tokens
+*token*
+*secret*
+*key*
+
+# Private wallet files
+*.json
+*.wallet
+*.key
+
+# Captcha images
+captchas/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Personal profile forms
+profiles/
+personal/
+*.pdf
+*.doc
+*.docx
